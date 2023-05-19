@@ -1,5 +1,6 @@
-# tiêu đề 1: 
-## tiêu đề 2:
-  [ trong này sẽ là gì đó ] 
+<details>
+<summary> Tip </summary>
+nói gì đó ở đây nè 
+</details>
  
 
